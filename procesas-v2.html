@@ -100,6 +100,11 @@
   .step p:last-child { margin-bottom: 0; }
   .step .out { color: var(--ink); }
   .step .note { font-size: 13.5px; color: var(--muted); }
+  .sub-actions {
+    margin: 6px 0 8px; padding-left: 18px; color: var(--ink-2); font-size: 14.2px;
+    display: grid; gap: 4px;
+  }
+  .sub-actions strong { color: var(--ink); }
 
   /* Plain Clean Table for ISO Part */
   table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 14px; }
@@ -180,7 +185,7 @@
         <rect x="8" y="24" width="146" height="80" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.3"/>
         <text x="20" y="46" font-size="10.5" font-weight="600" fill="#64748B">1. PRADŽIA</text>
         <text x="20" y="66" font-size="13.5" font-weight="700" fill="#0F172A">Kliento paraiška</text>
-        <text x="20" y="85" font-size="11.5" fill="#475569">Įkeliate Excel failą</text>
+        <text x="20" y="85" font-size="11.2" fill="#475569">Nutempiate (drag &amp; drop)</text>
 
         <!-- Arrow 1 -> 2 -->
         <line x1="154" y1="64" x2="196" y2="64" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
@@ -194,18 +199,18 @@
 
         <!-- Arrow 2 -> 3 (generous 72px gap) -->
         <line x1="384" y1="64" x2="452" y2="64" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arr-b)"/>
-        <text x="418" y="54" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1D4ED8" class="lbl-halo">1 mygtukas</text>
+        <text x="418" y="54" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1D4ED8" class="lbl-halo">automatiškai</text>
 
         <!-- Node 3: Jūsų Excel (OneDrive) -->
         <rect x="456" y="20" width="184" height="88" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
         <text x="470" y="41" font-size="10.5" font-weight="700" fill="#047857">3. JŪSŲ EXCEL (ONEDRIVE)</text>
-        <text x="470" y="60" font-size="13.5" font-weight="700" fill="#0F172A">Švari šablono kopija</text>
-        <text x="470" y="78" font-size="11.5" fill="#334155">Jūsų formulės, grafikai,</text>
-        <text x="470" y="95" font-size="11.5" fill="#334155">kiti bandymai ir protokolas</text>
+        <text x="470" y="60" font-size="13.5" font-weight="700" fill="#0F172A">Skaičiavimas ir failai</text>
+        <text x="470" y="78" font-size="11.5" fill="#334155">Surašo duomenis už jus →</text>
+        <text x="470" y="95" font-size="11.5" fill="#334155">Excel paruošia protokolus</text>
 
         <!-- Arrow 3 -> 4 (generous 68px gap) -->
         <line x1="640" y1="64" x2="704" y2="64" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
-        <text x="672" y="54" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569" class="lbl-halo">„Patikrinti“</text>
+        <text x="672" y="54" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569" class="lbl-halo">patikrina</text>
 
         <!-- Node 4: Patikra + Vadovė -->
         <rect x="708" y="20" width="164" height="88" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
@@ -216,7 +221,7 @@
 
         <!-- Feedback loop: Patikra back to Project card -->
         <path d="M 790 108 L 790 136 L 292 136 L 292 112" fill="none" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arr)"/>
-        <text x="556" y="139" text-anchor="middle" font-size="10.5" fill="#475569" class="lbl-halo">Galutiniai failai susiejami su projekto kortele (lieka ir „OneDrive“, ir programoje)</text>
+        <text x="556" y="139" text-anchor="middle" font-size="10.5" fill="#475569" class="lbl-halo">Visi sugeneruoti failai lieka „OneDrive“ aplanke ir iškart atsiranda projekto kortelėje</text>
 
         <!-- BOTTOM ROW: TWO QUIET BRANCHES (y = 192..270) -->
         <!-- Branch A: Automatic Register + Load -->
@@ -248,10 +253,13 @@
       <li class="step">
         <div class="num">1</div>
         <div>
-          <div class="step-h"><strong>Paraiškos įkėlimas ir patvirtinimas</strong><span class="where">Programoje</span></div>
-          <p>Įkeliate kliento paraiškos Excel failą. Programa nuskaito užsakovą, objektą, gręžinius, gylius ir užsakytus bandymus — jūs peržiūrite viename lange ir paspaudžiate „Patvirtinti“.</p>
+          <div class="step-h"><strong>Paraiškos įkėlimas ir patvirtinimas</strong><span class="where">Programoje (drag &amp; drop)</span></div>
+          <ul class="sub-actions">
+            <li><strong>Įkėlimas:</strong> tiesiog nutempiate kliento paraiškos Excel failą į programos langą (drag &amp; drop) arba pasirenkate iš kompiuterio.</li>
+            <li><strong>Peržiūra:</strong> programa pati ištraukia užsakovą, objektą, gręžinius, gylius ir užsakytus bandymus — jūs greitai peržiūrite ir paspaudžiate „Patvirtinti“.</li>
+          </ul>
           <p class="out"><strong>Rezultatas:</strong> susikuria projekto kortelė su mėginių sąrašu, automatiškai pasipildo užsakymų registras ir atsinaujina apkrova.</p>
-          <p class="note">Jei klientas vėliau papildo bandymų sąrašą — įkeliate naują paraiškos failą prie to paties užsakymo. Programa parodo tik skirtumus: jau padaryti bandymai išsaugomi, o nauji tiesiog prisideda.</p>
+          <p class="note">Jei klientas vėliau papildo bandymų sąrašą — tiesiog nutempiate naują paraiškos failą ant to paties projekto. Programa parodo tik skirtumus: jau padaryti bandymai išsaugomi, o nauji tiesiog prisideda.</p>
         </div>
       </li>
 
@@ -259,27 +267,38 @@
         <div class="num">2</div>
         <div>
           <div class="step-h"><strong>Svėrimai laboratorijoje (žurnalai Nr. 1, 2 ir 4)</strong><span class="where">Programoje (planšetėje arba kompiuteryje)</span></div>
-          <p>Laborantas atsidaro projektą, pasirenka mėginį bei svarstykles ir suveda svorius (indelio ar žiedo Nr., mases, kūgio įsmigimą, patalpos sąlygas). Prie kiekvieno įrašo automatiškai priskiriama, kas, kada ir kuriomis svarstyklėmis svėrė.</p>
+          <ul class="sub-actions">
+            <li><strong>Suvedimas:</strong> laborantas atsidaro projektą, pasirenka mėginį bei naudojamas svarstykles ir suveda svorius (indelio ar žiedo Nr., mases, kūgio įsmigimą, patalpos sąlygas).</li>
+            <li><strong>Fiksavimas:</strong> prie kiekvieno įrašo automatiškai išsisaugo, kas, kada ir kuriomis svarstyklėmis svėrė.</li>
+          </ul>
           <p class="out"><strong>Rezultatas:</strong> nebereikia popierinių žurnalų — bet kada vienu paspaudimu išsisaugote tvarkingą skaitmeninį PDF žurnalą.</p>
-          <p class="note">Visi kiti (pvz., mechaniniai) bandymai, kol jų nėra programoje, toliau pildomi jūsų Excel faile lygiai taip pat kaip iki šiol — darbas niekur nesustoja. Tiesioginį duomenų perkėlimą iš svarstyklių vertiname atskirai išbandę vietoje.</p>
+          <p class="note">Kiti (pvz., mechaniniai) bandymai, kol jų nėra programoje, toliau pildomi jūsų Excel faile lygiai taip pat kaip iki šiol — darbas niekur nesustoja. Tiesioginį duomenų perkėlimą iš svarstyklių vertiname atskirai išbandę vietoje.</p>
         </div>
       </li>
 
       <li class="step is-xls">
         <div class="num">3</div>
         <div>
-          <div class="step-h"><strong>Perkėlimas į jūsų Excel ir protokolų paruošimas</strong><span class="where">Programa → jūsų Excel („OneDrive“)</span></div>
-          <p>Baigus svėrimus, paspaudžiate vieną mygtuką. Programa paima <strong>švarią patvirtintą</strong> jūsų Excel šablono kopiją (ne seno darbo failą), įdeda ją į projekto aplanką „OneDrive“ diske ir surašo užsakovo duomenis, mėginius bei svorius.</p>
-          <p class="out"><strong>Rezultatas:</strong> atsidarote failą „Excel“ programoje — jūsų įprastos formulės pačios suskaičiuoja rezultatus ir paruošia visus grafikus, suvestines bei protokolus. Svorį suvedate 1 kartą, ranka perrašyti nebereikia.</p>
+          <div class="step-h"><strong>Automatinis perkėlimas į jūsų Excel ir dokumentų paruošimas</strong><span class="where">Programa → jūsų „OneDrive“ diskas</span></div>
+          <p><strong>Svarbu:</strong> su Excel jums <strong>nereikės dirbti iš naujo</strong> — jūsų Excel čia tarnauja tik tam, kad pagal jau patvirtintas formules automatiškai suskaičiuotų rezultatus ir sugeneruotų galutinius failus.</p>
+          <ul class="sub-actions">
+            <li><strong>1 paspaudimas programoje:</strong> baigus svėrimus, paspaudžiate mygtuką „Perkelti į Excel“.</li>
+            <li><strong>Švari kopija be jūsų darbo:</strong> programa pati paima švarią patvirtintą jūsų Excel šablono kopiją (ne seno darbo failą), sukuria užsakymo aplanką „OneDrive“ diske ir pati surašo visus užsakovo duomenis, mėginius bei svėrimus į reikiamas vietas.</li>
+            <li><strong>Skaičiavimas ir protokolai:</strong> jūsų Excel formulės pačios apskaičiuoja rezultatus ir užpildo grafikus, suvestines bei protokolų lapus — ranka perrašinėti skaičių nebereikia. Failą atsidarote tik jei norite peržiūrėti, pridėti retesnius/mechaninius bandymus arba išsaugoti galutinį protokolą.</li>
+          </ul>
+          <p class="out"><strong>Rezultatas:</strong> svorius suvedate tik 1 kartą programoje, o visas jūsų įprastas Excel su 100 % tomis pačiomis formulėmis ir grafikais paruoštas automatiškai.</p>
         </div>
       </li>
 
       <li class="step">
         <div class="num">4</div>
         <div>
-          <div class="step-h"><strong>Patikra po skaičiavimo ir galutiniai failai</strong><span class="where">Programoje + „OneDrive“</span></div>
-          <p>Peržiūrėję skaičiavimus Excel'yje (ir jei reikia — suvedę kitus bandymus) bei išsaugoję galutinius failus, programoje paspaudžiate „Patikrinti“.</p>
-          <p class="out"><strong>Rezultatas:</strong> programa patikrina, ar neliko tuščių langelių, praleisto mėginio ar Excel klaidų (pvz., <code>#REF!</code>, <code>#DIV/0!</code>), ir susieja failus su projekto kortele — viskas lieka ir „OneDrive“, ir programoje.</p>
+          <div class="step-h"><strong>Patikra po generavimo ir visi failai abiejose vietose</strong><span class="where">„OneDrive“ + Programoje</span></div>
+          <ul class="sub-actions">
+            <li><strong>Patikra:</strong> sugeneravus rezultatus ir protokolus, paspaudžiate „Patikrinti“ — programa peržiūri, ar neliko tuščio langelio, praleisto mėginio ar Excel klaidų (pvz., <code>#REF!</code>, <code>#DIV/0!</code>).</li>
+            <li><strong>Failai dvejose vietose vienu metu:</strong> visi sugeneruoti bandymų dokumentai (Excel skaičiuoklė, suvestinės, protokolai, PDF žurnalai) lieka jūsų įprastame „OneDrive“ aplanke <strong>ir lygiai tie patys failai iškart atsiranda programoje prie projekto kortelės</strong>.</li>
+          </ul>
+          <p class="out"><strong>Rezultatas:</strong> bet kurį dokumentą galite bet kada atsidaryti, peržiūrėti ar atsisiųsti tiek per savo „OneDrive“, tiek vienu paspaudimu tiesiai programoje.</p>
         </div>
       </li>
 
