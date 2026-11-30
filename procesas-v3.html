@@ -76,16 +76,17 @@
     vertical-align: top; color: var(--ink-2); line-height: 1.46;
   }
   tr:last-child td { border-bottom: 0; }
-  .col-step { width: 21%; font-weight: 650; color: var(--ink); }
-  .col-you { width: 34%; color: var(--ink); }
+  .col-step { width: 22%; font-weight: 650; color: var(--ink); }
+  .step-cell { display: flex; align-items: flex-start; gap: 8px; }
+  .col-you { width: 33%; color: var(--ink); }
   .col-out { width: 45%; color: var(--ink-2); }
   .col-out strong { color: var(--ink); }
   .col-out em { font-style: normal; color: var(--muted); display: block; margin-top: 3px; font-size: 12.8px; }
 
   .badge {
-    display: inline-grid; place-items: center;
-    width: 21px; height: 21px; border-radius: 50%; margin-right: 7px;
-    font-size: 11.5px; font-weight: 700; vertical-align: middle;
+    display: inline-grid; place-items: center; flex: none;
+    width: 21px; height: 21px; border-radius: 50%; margin-top: 1px;
+    font-size: 11.5px; font-weight: 700;
     background: var(--blue-soft); color: var(--blue);
   }
   .badge.g { background: var(--green-soft); color: var(--green); }
@@ -182,7 +183,7 @@
         <line x1="626" y1="51" x2="664" y2="51" stroke="#64748B" stroke-width="1.5" marker-end="url(#a)"/>
 
         <rect x="668" y="14" width="166" height="74" rx="9" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
-        <text x="680" y="34" font-size="10.5" font-weight="700" fill="#0F172A">4–5. PATIKRA IR REZULTATAS</text>
+        <text x="680" y="34" font-size="10.5" font-weight="700" fill="#0F172A">4–5. PATIKRA IR FAILAI</text>
         <text x="680" y="53" font-size="13" font-weight="700" fill="#0F172A">Failai abiejose vietose</text>
         <text x="680" y="71" font-size="11.5" fill="#334155">„OneDrive“ + programoje</text>
 
@@ -213,32 +214,32 @@
       </thead>
       <tbody>
         <tr>
-          <td class="col-step"><span class="badge">1</span>Paraiška</td>
+          <td class="col-step"><div class="step-cell"><span class="badge">1</span><span>Paraiška</span></div></td>
           <td class="col-you">Nutempiate kliento Excel failą į programą (drag &amp; drop) ir patvirtinate.</td>
           <td class="col-out">Sukuriamas projektas, mėginių sąrašas, pasipildo registras ir apkrova.<em>Jei klientas papildo paraišką — nutempiate naują failą: parodo skirtumus, atliktų bandymų neliečia.</em></td>
         </tr>
         <tr>
-          <td class="col-step"><span class="badge">2</span>Svėrimai (Nr. 1, 2, 4)</td>
+          <td class="col-step"><div class="step-cell"><span class="badge">2</span><span>Svėrimai (Nr. 1, 2, 4)</span></div></td>
           <td class="col-you">Planšetėje ar kompiuteryje pasirenkate mėginį, svarstykles ir suvedate svorius.</td>
           <td class="col-out">Išsaugoma, kas, kada ir kuo svėrė + 1 paspaudimu <strong>PDF žurnalas</strong> (be popieriaus).<em>Kiti / mechaniniai bandymai pildomi jūsų Excel kaip įprasta. Tiesioginis prietaisų pajungimas — atskiras darbas išbandžius vietoje.</em></td>
         </tr>
         <tr>
-          <td class="col-step"><span class="badge g">3</span>Jūsų Excel („OneDrive“)</td>
+          <td class="col-step"><div class="step-cell"><span class="badge g">3</span><span>Jūsų Excel („OneDrive“)</span></div></td>
           <td class="col-you">Paspaudžiate 1 mygtuką <strong>„Perkelti į Excel“</strong>. <em>Su Excel dirbti iš naujo nereikia.</em></td>
           <td class="col-out">Programa paima <strong>švarią</strong> šablono kopiją, sukuria užsakymo aplanką „OneDrive“ ir pati surašo svorius — <strong>jūsų formulės pačios apskaičiuoja rezultatus, grafikus ir protokolus</strong>.<em>Excel atsidarote tik jei norite peržiūrėti, įvesti kitus bandymus ar išsaugoti protokolą.</em></td>
         </tr>
         <tr>
-          <td class="col-step"><span class="badge">4</span>Patikra ir failai</td>
+          <td class="col-step"><div class="step-cell"><span class="badge">4</span><span>Patikra ir failai</span></div></td>
           <td class="col-you">Paspaudžiate <strong>„Patikrinti“</strong>.</td>
           <td class="col-out">Patikrina, ar neliko tuščių vietų, praleisto mėginio ar <code>#REF!</code>. <strong>Visi sugeneruoti failai lieka „OneDrive“ aplanke IR iškart atsiranda projekto kortelėje programoje</strong> (atidaromi bet kada).</td>
         </tr>
         <tr>
-          <td class="col-step"><span class="badge i">5</span>Tvirtinimas ir versijos</td>
+          <td class="col-step"><div class="step-cell"><span class="badge i">5</span><span>Tvirtinimas ir versijos</span></div></td>
           <td class="col-you">Vadovė peržiūri ir patvirtina protokolą (prireikus įkelia pataisą su priežastimi).</td>
           <td class="col-out">Ankstesnė versija neištrinama — lieka archyve auditui su visa eiga nuo paraiškos ir svarstyklių iki protokolo.</td>
         </tr>
         <tr>
-          <td class="col-step"><span class="badge">6</span>Apkrova vadovei</td>
+          <td class="col-step"><div class="step-cell"><span class="badge">6</span><span>Apkrova vadovei</span></div></td>
           <td class="col-you">Nieko papildomai pildyti nereikia — tik atsidarote apkrovos ekraną.</td>
           <td class="col-out">Per kelias sekundes (net telefonu) matosi esama eilė, orientacinis naujo darbo laikas pagal panašius užsakymus ir pagrindiniai klientai.</td>
         </tr>
