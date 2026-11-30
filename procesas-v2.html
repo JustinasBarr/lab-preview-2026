@@ -159,7 +159,7 @@
     <!-- SIMPLE WHITEBOARD CONNECTION SCHEME -->
     <h2 class="first">Bendra ryšių schema</h2>
     <div class="scheme-box">
-      <svg class="scheme-svg" viewBox="0 0 820 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Darbo eigos ryšių schema">
+      <svg class="scheme-svg" viewBox="0 0 880 284" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Darbo eigos ryšių schema">
         <defs>
           <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#64748B"/>
@@ -170,66 +170,69 @@
           <marker id="arr-i" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4F46E5"/>
           </marker>
+          <style>
+            .lbl-halo { paint-order: stroke; stroke: #F7F9FC; stroke-width: 6px; stroke-linejoin: round; }
+          </style>
         </defs>
 
-        <!-- MAIN DAILY CHAIN (y = 26..102) -->
+        <!-- MAIN DAILY CHAIN (y = 20..108) -->
         <!-- Node 1: Paraiška -->
-        <rect x="8" y="26" width="136" height="76" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.3"/>
-        <text x="20" y="48" font-size="11" font-weight="600" fill="#64748B">1. PRADŽIA</text>
-        <text x="20" y="67" font-size="13.5" font-weight="700" fill="#0F172A">Kliento paraiška</text>
+        <rect x="8" y="24" width="146" height="80" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.3"/>
+        <text x="20" y="46" font-size="10.5" font-weight="600" fill="#64748B">1. PRADŽIA</text>
+        <text x="20" y="66" font-size="13.5" font-weight="700" fill="#0F172A">Kliento paraiška</text>
         <text x="20" y="85" font-size="11.5" fill="#475569">Įkeliate Excel failą</text>
 
         <!-- Arrow 1 -> 2 -->
-        <line x1="144" y1="64" x2="178" y2="64" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+        <line x1="154" y1="64" x2="196" y2="64" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
 
         <!-- Node 2: Programa (Svėrimai) -->
-        <rect x="182" y="20" width="186" height="88" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
-        <text x="195" y="42" font-size="11" font-weight="700" fill="#1D4ED8">2. PROGRAMA</text>
-        <text x="195" y="61" font-size="13.5" font-weight="700" fill="#0F172A">Projektas ir svėrimai</text>
-        <text x="195" y="79" font-size="11.5" fill="#334155">Žurnalai Nr. 1, 2 ir 4</text>
-        <text x="195" y="95" font-size="11" fill="#5B677A">(planšetėje / PC → PDF)</text>
+        <rect x="200" y="20" width="184" height="88" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+        <text x="214" y="41" font-size="10.5" font-weight="700" fill="#1D4ED8">2. PROGRAMA</text>
+        <text x="214" y="60" font-size="13.5" font-weight="700" fill="#0F172A">Projektas ir svėrimai</text>
+        <text x="214" y="78" font-size="11.5" fill="#334155">Žurnalai Nr. 1, 2 ir 4</text>
+        <text x="214" y="95" font-size="11" fill="#5B677A">(planšetėje / PC → PDF)</text>
 
-        <!-- Arrow 2 -> 3 -->
-        <line x1="368" y1="64" x2="416" y2="64" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arr-b)"/>
-        <text x="392" y="54" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1D4ED8">1 mygtukas</text>
+        <!-- Arrow 2 -> 3 (generous 72px gap) -->
+        <line x1="384" y1="64" x2="452" y2="64" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arr-b)"/>
+        <text x="418" y="54" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1D4ED8" class="lbl-halo">1 mygtukas</text>
 
         <!-- Node 3: Jūsų Excel (OneDrive) -->
-        <rect x="420" y="20" width="188" height="88" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
-        <text x="433" y="42" font-size="11" font-weight="700" fill="#047857">3. JŪSŲ EXCEL (ONEDRIVE)</text>
-        <text x="433" y="61" font-size="13.5" font-weight="700" fill="#0F172A">Švari šablono kopija</text>
-        <text x="433" y="79" font-size="11.5" fill="#334155">Jūsų formulės, grafikai,</text>
-        <text x="433" y="95" font-size="11.5" fill="#334155">kiti bandymai ir protokolas</text>
+        <rect x="456" y="20" width="184" height="88" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+        <text x="470" y="41" font-size="10.5" font-weight="700" fill="#047857">3. JŪSŲ EXCEL (ONEDRIVE)</text>
+        <text x="470" y="60" font-size="13.5" font-weight="700" fill="#0F172A">Švari šablono kopija</text>
+        <text x="470" y="78" font-size="11.5" fill="#334155">Jūsų formulės, grafikai,</text>
+        <text x="470" y="95" font-size="11.5" fill="#334155">kiti bandymai ir protokolas</text>
 
-        <!-- Arrow 3 -> 4 -->
-        <line x1="608" y1="64" x2="656" y2="64" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
-        <text x="632" y="54" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">„Patikrinti“</text>
+        <!-- Arrow 3 -> 4 (generous 68px gap) -->
+        <line x1="640" y1="64" x2="704" y2="64" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+        <text x="672" y="54" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569" class="lbl-halo">„Patikrinti“</text>
 
         <!-- Node 4: Patikra + Vadovė -->
-        <rect x="660" y="20" width="152" height="88" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
-        <text x="673" y="42" font-size="11" font-weight="700" fill="#0F172A">4–5. PABAIGA</text>
-        <text x="673" y="61" font-size="13.5" font-weight="700" fill="#0F172A">Patikra ir tvirtinimas</text>
-        <text x="673" y="79" font-size="11.5" fill="#334155">Klaidų radimas, failai</text>
-        <text x="673" y="95" font-size="11.5" fill="#334155">ir protokolų versijos</text>
+        <rect x="708" y="20" width="164" height="88" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
+        <text x="722" y="41" font-size="10.5" font-weight="700" fill="#0F172A">4–5. PABAIGA</text>
+        <text x="722" y="60" font-size="13.5" font-weight="700" fill="#0F172A">Patikra ir tvirtinimas</text>
+        <text x="722" y="78" font-size="11.5" fill="#334155">Klaidų patikra, failai</text>
+        <text x="722" y="95" font-size="11.5" fill="#334155">ir protokolų versijos</text>
 
-        <!-- Feedback loop: Patikra back to Project card (dashed subtle line) -->
-        <path d="M 736 108 L 736 132 L 275 132 L 275 112" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arr)"/>
-        <text x="506" y="127" text-anchor="middle" font-size="10.5" fill="#64748B">Galutiniai failai susiejami su projekto kortele (lieka ir „OneDrive“, ir programoje)</text>
+        <!-- Feedback loop: Patikra back to Project card -->
+        <path d="M 790 108 L 790 136 L 292 136 L 292 112" fill="none" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+        <text x="556" y="139" text-anchor="middle" font-size="10.5" fill="#475569" class="lbl-halo">Galutiniai failai susiejami su projekto kortele (lieka ir „OneDrive“, ir programoje)</text>
 
-        <!-- BOTTOM ROW: TWO QUIET BRANCHES -->
+        <!-- BOTTOM ROW: TWO QUIET BRANCHES (y = 192..270) -->
         <!-- Branch A: Automatic Register + Load -->
-        <line x1="230" y1="108" x2="230" y2="170" stroke="#2563EB" stroke-width="1.3" marker-end="url(#arr-b)"/>
-        <rect x="8" y="174" width="372" height="72" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
-        <text x="22" y="196" font-size="11" font-weight="700" fill="#1D4ED8">6. AUTOMATIŠKAI VADOVEI (BE PAPILDOMO PILDYMO)</text>
-        <text x="22" y="216" font-size="13" font-weight="650" fill="#0F172A">Užsakymų registras + laboratorijos apkrova</text>
-        <text x="22" y="234" font-size="11.5" fill="#475569">Eilė, orientacinis naujo darbo laikas telefonu ir pagrindiniai užsakovai</text>
+        <line x1="238" y1="108" x2="238" y2="188" stroke="#2563EB" stroke-width="1.4" marker-end="url(#arr-b)"/>
+        <rect x="8" y="192" width="414" height="78" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+        <text x="24" y="214" font-size="10.5" font-weight="700" fill="#1D4ED8">6. AUTOMATIŠKAI VADOVEI (BE PAPILDOMO PILDYMO)</text>
+        <text x="24" y="235" font-size="13" font-weight="650" fill="#0F172A">Užsakymų registras + laboratorijos apkrova</text>
+        <text x="24" y="254" font-size="11.5" fill="#475569">Eilė, orientacinis naujo darbo laikas telefonu ir pagrindiniai klientai</text>
 
-        <!-- Branch B: ISO Package (Package 2) connecting up into Bench/Equipment -->
-        <path d="M 590 174 L 590 152 L 326 152 L 326 112" fill="none" stroke="#4F46E5" stroke-width="1.3" marker-end="url(#arr-i)"/>
-        <text x="466" y="147" text-anchor="middle" font-size="10.5" font-weight="600" fill="#4338CA">ryšys su prietaisais ir darbuotojais</text>
-        <rect x="412" y="174" width="400" height="72" rx="10" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
-        <text x="426" y="196" font-size="11" font-weight="700" fill="#4338CA">2 PAKETAS · ISO TVARKA (TOJE PAČIOJE PROGRAMOJE)</text>
-        <text x="426" y="216" font-size="13" font-weight="650" fill="#0F172A">5 aplankas · Kalibravimai · Leidimai · Dokumentų registras</text>
-        <text x="426" y="234" font-size="11.5" fill="#475569">Esamus sąrašus perkeliame mes · Auditui išsisaugote užpildytas lenteles</text>
+        <!-- Branch B: ISO Package (Package 2) connecting cleanly up into Bench/Equipment -->
+        <path d="M 654 192 L 654 166 L 348 166 L 348 112" fill="none" stroke="#4F46E5" stroke-width="1.4" marker-end="url(#arr-i)"/>
+        <text x="506" y="169" text-anchor="middle" font-size="10.5" font-weight="600" fill="#4338CA" class="lbl-halo">ryšys su prietaisais ir darbuotojais</text>
+        <rect x="444" y="192" width="428" height="78" rx="10" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+        <text x="460" y="214" font-size="10.5" font-weight="700" fill="#4338CA">2 PAKETAS · ISO TVARKA (TOJE PAČIOJE PROGRAMOJE)</text>
+        <text x="460" y="235" font-size="13" font-weight="650" fill="#0F172A">5 aplankas · Kalibravimai · Leidimai · Dokumentai</text>
+        <text x="460" y="254" font-size="11.5" fill="#475569">Esamus sąrašus perkeliame mes · Auditui paruošiamos lentelės</text>
       </svg>
 
       <div class="scheme-legend">
